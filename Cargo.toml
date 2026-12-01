@@ -21,16 +21,16 @@ reth-zstd-compressors = { version = "0.8.2", path = "crates/zstd-compressors", d
 # eth/alloy
 alloy-primitives = { version = "1.5.6", default-features = false, features = ["map-foldhash"] }
 alloy-rlp = { version = "0.3.13", default-features = false, features = ["core-net"] }
-alloy-rpc-types-eth = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51", version = "2.6.1", default-features = false }
+alloy-rpc-types-eth = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc", version = "2.6.1", default-features = false }
 alloy-trie = { version = "0.9.6", default-features = false }
-alloy-consensus = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51", version = "2.6.1", default-features = false }
-alloy-eips = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51", version = "2.6.1", default-features = false }
-alloy-network = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51", version = "2.6.1", default-features = false }
-alloy-signer = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51", version = "2.6.1", default-features = false }
-alloy-genesis = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51", version = "2.6.1", default-features = false }
-alloy-eip7928 = { git = "https://github.com/Rimeeeeee/eips", rev = "4a3bd1ad1964ff9eb37c8b0b8668ac7bdab1d01c", version = "0.4.10", default-features = false }
+alloy-consensus = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc", version = "2.6.1", default-features = false }
+alloy-eips = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc", version = "2.6.1", default-features = false }
+alloy-network = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc", version = "2.6.1", default-features = false }
+alloy-signer = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc", version = "2.6.1", default-features = false }
+alloy-genesis = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc", version = "2.6.1", default-features = false }
+alloy-eip7928 = { git = "https://github.com/Rimeeeeee/eips", rev = "b4416bcd351dc9053b49f92e03b5ca90c75af630", version = "0.4.10", default-features = false }
 
-evm2 = { git = "https://github.com/Soubhik-10/evm2", rev = "073795a83428d48db96dc6b980664b35a26650ec", default-features = false }
+evm2 = { git = "https://github.com/Soubhik-10/evm2", rev = "8f4db5ef3a3e4e2dd857be5e64e1046c6e435891", default-features = false }
 
 # misc
 bytes = { version = "1.11.1", default-features = false }
@@ -148,16 +148,17 @@ significant_drop_tightening = "allow"
 too_long_first_doc_paragraph = "allow"
 
 [patch.crates-io]
-alloy-eip7928 = { git = "https://github.com/Rimeeeeee/eips", rev = "4a3bd1ad1964ff9eb37c8b0b8668ac7bdab1d01c" }
-alloy-consensus = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51" }
-alloy-consensus-any = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51" }
-alloy-eips = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51" }
-alloy-genesis = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51" }
-alloy-json-rpc = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51" }
-alloy-network = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51" }
-alloy-network-primitives = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51" }
-alloy-rpc-types-any = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51" }
-alloy-rpc-types-eth = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51" }
-alloy-serde = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51" }
-alloy-signer = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51" }
-alloy-tx-macros = { git = "https://github.com/Soubhik-10/alloy", rev = "56061d204259990f75f4be92fb278fd3ce016a51" }
+alloy-eip8141 = { git = "https://github.com/Rimeeeeee/eips", rev = "b4416bcd351dc9053b49f92e03b5ca90c75af630" }
+alloy-eip7928 = { git = "https://github.com/Rimeeeeee/eips", rev = "b4416bcd351dc9053b49f92e03b5ca90c75af630" }
+alloy-consensus = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc" }
+alloy-consensus-any = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc" }
+alloy-eips = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc" }
+alloy-genesis = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc" }
+alloy-json-rpc = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc" }
+alloy-network = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc" }
+alloy-network-primitives = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc" }
+alloy-rpc-types-any = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc" }
+alloy-rpc-types-eth = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc" }
+alloy-serde = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc" }
+alloy-signer = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc" }
+alloy-tx-macros = { git = "https://github.com/Soubhik-10/alloy", rev = "ca61e5b458246ca663a9f12e25f47c8eb6c8dffc" }
